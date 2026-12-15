@@ -1,19 +1,19 @@
 tools:
     - name: eslint
       languages: [Javascript, TypeScript]
-      extensions: [.js, .jsm, .jsx, .mjs, .ts, .tsx, .vue]
+      extensions: [.cjs, .cts, .js, .jsm, .jsx, .mjs, .mts, .ts, .tsx, .vue]
       files: []
     - name: lizard
       languages: [Java, Javascript, Python, TypeScript]
-      extensions: [.java, .js, .jsm, .jsx, .mjs, .py, .ts, .tsx, .vue]
+      extensions: [.cjs, .cts, .java, .js, .jsm, .jsx, .mjs, .mts, .py, .ts, .tsx, .vue]
       files: []
     - name: opengrep
       languages: [Java, Javascript, Python, TypeScript]
-      extensions: [.java, .js, .jsm, .jsx, .mjs, .py, .ts, .tsx, .vue]
+      extensions: [.cjs, .cts, .java, .js, .jsm, .jsx, .mjs, .mts, .py, .ts, .tsx, .vue]
       files: []
     - name: pmd
       languages: [Java, Javascript, TypeScript]
-      extensions: [.java, .js, .jsm, .jsx, .mjs, .ts, .tsx, .vue]
+      extensions: [.cjs, .cts, .java, .js, .jsm, .jsx, .mjs, .mts, .ts, .tsx, .vue]
       files: []
     - name: pylint
       languages: [Python]
@@ -21,5 +21,5 @@ tools:
       files: []
     - name: trivy
       languages: [JSON, Java, Javascript, Python, TypeScript]
-      extensions: [.java, .js, .jsm, .json, .jsx, .mjs, .py, .ts, .tsx, .vue]
+      extensions: [.cjs, .cts, .java, .js, .jsm, .json, .jsx, .mjs, .mts, .py, .ts, .tsx, .vue]
       files: [Pipfile.lock, gradle.lockfile, package-lock.json, package.json, pnpm-lock.yaml, poetry.lock, pom.xml, requirements.txt, uv.lock, yarn.lock]
